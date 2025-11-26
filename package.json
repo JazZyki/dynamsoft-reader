@@ -1,29 +1,31 @@
 {
-  "name": "dbr-react",
+  "name": "dynasoft-next-test-app",
+  "version": "0.1.0",
   "private": true,
-  "version": "0.0.0",
-  "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
   },
   "dependencies": {
+    "dynamsoft-barcode-reader": "^10.4.31",
     "dynamsoft-barcode-reader-bundle": "11.2.4000",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "dynamsoft-camera-enhancer": "^4.1.1",
+    "dynamsoft-capture-vision-router": "^2.4.33",
+    "dynamsoft-core": "^3.4.31",
+    "dynamsoft-license": "^3.4.31",
+    "dynamsoft-utility": "^1.4.32",
+    "next": "16.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
   },
   "devDependencies": {
-    "@eslint/js": "^9.33.0",
-    "@types/react": "^19.1.10",
-    "@types/react-dom": "^19.1.7",
-    "@vitejs/plugin-react": "^5.0.0",
-    "eslint": "^9.33.0",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.20",
-    "globals": "^16.3.0",
-    "typescript": "~5.8.3",
-    "typescript-eslint": "^8.39.1",
-    "vite": "^7.1.2"
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.4",
+    "typescript": "^5"
   }
 }
